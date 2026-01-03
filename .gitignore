@@ -1,0 +1,10 @@
+# Generated images
+*.png
+
+# Claude Code internal state
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
